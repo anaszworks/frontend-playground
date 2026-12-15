@@ -9,7 +9,7 @@ A collection of small frontend projects by [Anas Zitouny](https://github.com/ana
 | Project | What it does | Technologies |
 | --- | --- | --- |
 | [SoulTravel](projects/demos/soul-travel/) | Travel landing page with a collapsible menu and entrance animations | HTML, CSS, JavaScript, Remix Icon, ScrollReveal |
-| [YouTube clone](projects/demos/youtube-clone/) | Recreates a video homepage with sidebar navigation and a thumbnail grid | HTML, CSS, Material Icons |
+| [YouTube clone](projects/demos/youtube-clone/) | Youtube homepage with sidebar navigation and a thumbnail grid | HTML, CSS, Material Icons |
 | [To-do app](projects/demos/todo-app/) | Add, edit, complete and delete tasks | HTML, JavaScript, Tailwind CSS, Font Awesome |
 | [Digital clock](projects/demos/digital-clock/) | Displays local time with circular progress indicators | HTML, CSS, JavaScript, SVG |
 | [Stopwatch](projects/demos/stopwatch/) | Start, pause and reset an elapsed-time counter | HTML, CSS, JavaScript |
