@@ -1,0 +1,17 @@
+# Keep existing Netlify bookmarks and relative asset URLs working.
+/assets/projects/4/  /demos/stopwatch/  301
+/assets/projects/4/*  /demos/stopwatch/:splat  301
+/assets/projects/5/  /demos/todo-app/  301
+/assets/projects/5/*  /demos/todo-app/:splat  301
+/assets/projects/Calculator-/  /demos/calculator/  301
+/assets/projects/Calculator-/*  /demos/calculator/:splat  301
+/assets/projects/Digital%20Clock/  /demos/digital-clock/  301
+/assets/projects/Digital%20Clock/*  /demos/digital-clock/:splat  301
+/assets/projects/Youtube/  /demos/youtube-clone/  301
+/assets/projects/Youtube/*  /demos/youtube-clone/:splat  301
+/assets/projects/travel/  /demos/soul-travel/  301
+/assets/projects/travel/*  /demos/soul-travel/:splat  301
+/assets/projects/youtube/  /demos/youtube-clone/  301
+/assets/projects/youtube/*  /demos/youtube-clone/:splat  301
+/assets/projects/calculator-/  /demos/calculator/  301
+/assets/projects/calculator-/*  /demos/calculator/:splat  301
