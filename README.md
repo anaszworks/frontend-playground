@@ -1,39 +1,25 @@
 # Frontend Playground
 
-A collection of small frontend projects by [Anas Zitouny](https://github.com/anaszworks). The gallery brings together interface studies, JavaScript utilities and two separately hosted websites.
+**[Explore the live gallery on Netlify](https://anas-projects.netlify.app/)**
 
-[Visit the live gallery](https://anas-projects.netlify.app/)
+A collection of frontend projects by [Anas Zitouny](https://github.com/anaszworks).
 
-## Projects in this repository
+## Project showcase
 
-| Project | What it does | Technologies |
+| Project | Highlights | Technologies |
 | --- | --- | --- |
-| [SoulTravel](projects/demos/soul-travel/) | Travel landing page with a collapsible menu and entrance animations | HTML, CSS, JavaScript, Remix Icon, ScrollReveal |
+| [SoulTravel](projects/demos/soul-travel/) | Travel landing page with animated sections | HTML, CSS, JavaScript, Remix Icon, ScrollReveal |
 | [YouTube clone](projects/demos/youtube-clone/) | Youtube homepage with sidebar navigation and a thumbnail grid | HTML, CSS, Material Icons |
 | [To-do app](projects/demos/todo-app/) | Add, edit, complete and delete tasks | HTML, JavaScript, Tailwind CSS, Font Awesome |
-| [Digital clock](projects/demos/digital-clock/) | Displays local time with circular progress indicators | HTML, CSS, JavaScript, SVG |
-| [Stopwatch](projects/demos/stopwatch/) | Start, pause and reset an elapsed-time counter | HTML, CSS, JavaScript |
-| [Calculator](projects/demos/calculator/) | Enter and evaluate arithmetic expressions | HTML, CSS, JavaScript |
+| [Digital clock](projects/demos/digital-clock/) | Local time with circular indicators | HTML, CSS, JavaScript, SVG |
+| [Stopwatch](projects/demos/stopwatch/) | Start, pause and reset a timer | HTML, CSS, JavaScript |
+| [Calculator](projects/demos/calculator/) | Basic arithmetic | HTML, CSS, JavaScript |
 
-## External projects
+**More live projects** · [Responsive books website](https://responsive-book-website-by-anas.netlify.app/) · [React portfolio](https://66cfb24a29e7904bce10bf00--venerable-starship-b11a62.netlify.app/)
 
-The gallery also links to the [responsive books website](https://responsive-book-website-by-anas.netlify.app/) and the [React portfolio](https://66cfb24a29e7904bce10bf00--venerable-starship-b11a62.netlify.app/). Their source code is maintained separately.
+## Repository structure
 
-## Run locally
-
-Open [projects/index.html](projects/index.html) in a browser, or serve the gallery over HTTP with Python 3.
-
-```sh
-git clone https://github.com/anaszworks/frontend-playground.git
-cd frontend-playground
-python -m http.server 8000 --directory projects
-```
-
-Visit [localhost:8000](http://localhost:8000/). No package installation or build step is required. Some demos load fonts, icons and scripts from CDNs and need an internet connection.
-
-## Repository layout
-
-- [projects/](projects/) is the static site root and Netlify publish directory.
-- [projects/assets/](projects/assets/) contains the gallery styles, preview images and scripts, including Swiper for the carousel.
-- [projects/demos/](projects/demos/) contains the six standalone projects. Each folder has its own `index.html`.
-- [projects/_redirects](projects/_redirects) maps legacy Netlify paths to the renamed demos. A basic local file server only serves the new paths.
+- [projects/index.html](projects/index.html) — Gallery homepage
+- [projects/assets/](projects/assets/) — Styles, images and scripts for the Swiper carousel
+- [projects/demos/](projects/demos/) — Six standalone projects
+- [projects/_redirects](projects/_redirects) — Netlify redirects
